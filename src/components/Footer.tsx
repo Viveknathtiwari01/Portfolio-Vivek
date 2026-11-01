@@ -21,7 +21,7 @@ const Footer = () => {
     {
       name: 'Email',
       icon: FaEnvelope,
-      href: 'mailto:viveknath62094@gmail.com',
+      href: 'mailto:viveknathtiwari.dev@gmail.com',
     },
     {
       name: 'X',

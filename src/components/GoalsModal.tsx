@@ -15,6 +15,9 @@ import {
     SiExpress,
     SiMongodb,
     SiMysql,
+    SiPython,
+    SiPostgresql,
+    SiTypescript,
 } from 'react-icons/si'
 
 interface GoalsModalProps {
@@ -24,11 +27,11 @@ interface GoalsModalProps {
 
 const GoalsModal = ({ isOpen, onClose }: GoalsModalProps) => {
     const currentStack = [
-        { icon: SiReact, name: 'React', color: '#61DAFB' },
+        { icon: SiReact, name: 'React.js', color: '#61DAFB' },
         { icon: SiNodedotjs, name: 'Node.js', color: '#339933' },
-        { icon: SiExpress, name: 'Express', color: '#64748b' },
-        { icon: SiMongodb, name: 'MongoDB', color: '#47A248' },
-        { icon: SiMysql, name: 'MySQL', color: '#4479A1' },
+        { icon: SiPython, name: 'FastAPI / Python', color: '#009688' },
+        { icon: SiTypescript, name: 'TypeScript', color: '#3178C6' },
+        { icon: SiPostgresql, name: 'PostgreSQL & MySQL', color: '#336791' },
     ]
 
     const goals = [
@@ -37,18 +40,18 @@ const GoalsModal = ({ isOpen, onClose }: GoalsModalProps) => {
             items: [
                 {
                     icon: FaBrain,
-                    title: 'Integrate AI into Full-Stack Products',
+                    title: 'Deepen AI & RAG Full-Stack Architectures',
                     description:
-                        'Combine my MERN expertise with AI/ML — embedding LLMs, intelligent search, and data-driven features into production applications.',
-                    tags: ['LLMs', 'RAG', 'MERN + AI'],
+                        'Seamlessly blend full-stack engineering with generative AI — building low-latency RAG pipelines, fine-tuned LLM agents, and HIPAA-secure healthcare applications.',
+                    tags: ['LLMs', 'RAG Pipelines', 'FastAPI + React', 'API Security'],
                     color: '#6366f1',
                 },
                 {
                     icon: FaChartLine,
-                    title: 'Ship Scalable SaaS Products',
+                    title: 'Engineer High-Scale Enterprise Platforms',
                     description:
-                        'Build and launch end-to-end SaaS platforms with robust backends, clean APIs, and performance-first UX that drive real user impact.',
-                    tags: ['SaaS', 'REST APIs', 'MySQL'],
+                        'Build and scale high-throughput SaaS platforms with robust PostgreSQL backends, clean RESTful APIs, and microservices architecture.',
+                    tags: ['PostgreSQL', 'FastAPI', 'Node.js', 'RBAC'],
                     color: '#8b5cf6',
                 },
             ],

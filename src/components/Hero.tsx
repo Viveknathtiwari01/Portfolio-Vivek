@@ -6,12 +6,18 @@ import { FiCpu, FiGlobe, FiZap } from 'react-icons/fi'
 
 const Hero = () => {
   const stats = [
-    { label: 'Products launched', value: '10+' },
-    { label: 'Clients worldwide', value: '14' },
-    { label: 'Sprint velocity boost', value: '32%' },
+    { label: 'Years Experience', value: '1+' },
+    { label: 'Key Projects Built', value: '8+' },
+    { label: 'Academic Standing', value: 'Gold Medal' },
   ]
 
-  const focusChips = ['Generative AI', 'MERN Stack', 'Product Strategy', 'DevOps']
+  const focusChips = [
+    'React.js & TypeScript',
+    'Node.js & FastAPI',
+    'PostgreSQL & DBs',
+    'LLMs, GenAI & RAG',
+    'API Security & RBAC',
+  ]
 
   return (
     <section id="home" className="section-hero relative overflow-hidden pt-28 pb-24">
@@ -29,7 +35,7 @@ const Hero = () => {
               <span className="inline-flex h-6 w-6 items-center justify-center rounded-full bg-indigo-600 text-white shadow">
                 <FiZap className="w-3 h-3" />
               </span>
-              Software Analyst · smartData Enterprises Inc., Mohali
+              Associate Level - 1 · smartData Enterprises Inc.
             </div>
 
             {/* Gold medal highlight */}
@@ -65,10 +71,10 @@ const Hero = () => {
               <h1 className="font-jakarta text-4xl sm:text-5xl lg:text-[3.25rem] font-bold text-gray-900 dark:text-white leading-[1.12]">
                 Building{' '}
                 <span className="text-gradient">AI-native</span>{' '}
-                products with crafted engineering.
+                & scalable web applications.
               </h1>
               <p className="text-base sm:text-lg text-gray-500 dark:text-gray-400 leading-relaxed max-w-xl">
-                I help teams ship resilient platforms faster — blending full-stack craftsmanship, machine learning, and thoughtful UX.
+                Full Stack Developer with 1+ year of professional experience building scalable web apps with React.js, TypeScript, Node.js, Python, FastAPI, and PostgreSQL — integrating LLMs, RAG pipelines, and OpenAI APIs.
               </p>
             </div>
 
@@ -87,9 +93,13 @@ const Hero = () => {
             {/* CTA buttons */}
             <div className="flex flex-wrap gap-3">
               <a href="#contact" className="button-primary">
-                Start a project
+                Get in touch
               </a>
-              <a href="/Vivek_Resume_June_update_25.pdf" className="button-secondary" download>
+              <a
+                href="/Resume.pdf"
+                className="button-secondary"
+                download="Vivek_Nath_Tiwari_Resume.pdf"
+              >
                 Download résumé
               </a>
             </div>
@@ -148,16 +158,16 @@ const Hero = () => {
                     Currently at
                   </p>
                   <p className="text-sm font-semibold text-gray-900 dark:text-white">
-                    smartData Enterprises Inc · Mohali
+                    smartData Enterprises Inc · Sahibzada Ajit Singh Nagar
                   </p>
                 </div>
               </div>
               <p className="text-xs text-gray-500 dark:text-gray-400 leading-relaxed">
-                Shipping secure, data-rich platforms with CI/CD, generative AI, and performance-first UX.
+                Associate Level - 1 (Promoted from Software Analyst) · Developing full-stack applications with React, TypeScript, Node.js, Python, FastAPI, and PostgreSQL — integrating LLMs &amp; RAG pipelines.
               </p>
               <div className="flex items-center gap-1.5 text-xs font-medium text-indigo-600 dark:text-indigo-400">
                 <FiGlobe className="w-3.5 h-3.5" />
-                Open to remote collaboration in 2026.
+                Sahibzada Ajit Singh Nagar (Mohali), Punjab · Open to global opportunities.
               </div>
             </div>
           </motion.div>

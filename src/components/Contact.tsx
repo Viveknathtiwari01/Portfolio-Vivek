@@ -43,17 +43,17 @@ const Contact = () => {
   }
 
   const socialLinks = [
-    { name: 'Download Resume', icon: FaFileDownload, href: '/Vivek_Resume_June_update_25.pdf', download: true },
-    { name: 'Email', icon: FaEnvelope, href: 'mailto:viveknath62094@gmail.com' },
+    { name: 'Download Resume', icon: FaFileDownload, href: '/Resume.pdf', download: 'Vivek_Nath_Tiwari_Resume.pdf' },
+    { name: 'Email', icon: FaEnvelope, href: 'mailto:viveknathtiwari.dev@gmail.com' },
     { name: 'GitHub', icon: FaGithub, href: 'https://github.com/Viveknathtiwari01' },
     { name: 'LinkedIn', icon: FaLinkedin, href: 'https://www.linkedin.com/in/vivek-nath-tiwari-a27156262/' },
   ]
 
   const contactDetails = [
-    { icon: FiMail, title: 'Email', description: 'viveknath62094@gmail.com', href: 'mailto:viveknath62094@gmail.com' },
-    { icon: FiPhoneCall, title: 'Consultation', description: 'Book via Calendly', href: 'https://calendly.com/viveknath62094/30min' },
+    { icon: FiMail, title: 'Email', description: 'viveknathtiwari.dev@gmail.com', href: 'mailto:viveknathtiwari.dev@gmail.com' },
+    { icon: FiPhoneCall, title: 'Phone', description: '+91 6209464451', href: 'tel:+916209464451' },
     { icon: FiClock, title: 'Response time', description: 'Within 24 hours · IST' },
-    { icon: FiMapPin, title: 'Based in', description: 'Bihar, India · Remote-friendly' },
+    { icon: FiMapPin, title: 'Based in', description: 'Mohali, Punjab, India' },
   ]
 
   const inputClass =
@@ -103,7 +103,7 @@ const Contact = () => {
                   Whether you need a production-grade MVP, AI integration, or platform modernization — let's craft a plan tailored to your timeline.
                 </p>
                 <div className="flex flex-wrap gap-2">
-                  {['Discovery', 'Strategy', 'AI/ML', 'Design systems'].map((chip) => (
+                  {['Full Stack Development', 'AI/ML & GenAI', 'FastAPI & Node.js', 'PostgreSQL & Security'].map((chip) => (
                     <span key={chip} className="px-3 py-1 text-[10px] font-semibold uppercase tracking-[0.15em] text-indigo-700 dark:text-indigo-400 bg-indigo-50 dark:bg-indigo-500/10 border border-indigo-100 dark:border-indigo-500/20 rounded-full">
                       {chip}
                     </span>

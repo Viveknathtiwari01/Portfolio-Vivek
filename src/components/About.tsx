@@ -13,40 +13,40 @@ const About = () => {
   const [isGoalsModalOpen, setIsGoalsModalOpen] = useState(false)
 
   const stats = [
-    { value: '1.5+', label: 'Years building web & AI products' },
-    { value: '6+', label: 'AI/ML prototypes shipped' },
-    { value: '10+', label: 'Cross-functional teams' },
+    { value: '1+ Yr', label: 'Professional Experience' },
+    { value: '8+', label: 'Production & AI Projects' },
+    { value: 'Gold', label: 'Medalist · MCA Rank 1' },
   ]
 
   const focusAreas = [
     {
       icon: FaLaptopCode,
       title: 'Full-stack engineering',
-      description: 'Modular, production-ready apps with Next.js, TypeScript, and the MERN stack.',
+      description: 'Production-ready web apps using React.js, TypeScript, Node.js, Python, and FastAPI.',
       points: [
-        'Scalable APIs & microservice architecture',
-        'Component libraries aligned to brand systems',
-        'Performance budgets & accessibility baked in',
+        'Scalable RESTful APIs & MVC architecture with Swagger docs',
+        'Relational & NoSQL databases: PostgreSQL, MySQL, MongoDB, Prisma',
+        'Enterprise security: JWT, RBAC, and HIPAA-aligned data handling',
       ],
     },
     {
       icon: FiCpu,
-      title: 'AI-first product thinking',
-      description: 'Bringing intelligence to interfaces with ML models and usable product flows.',
+      title: 'AI/ML & Generative AI',
+      description: 'Supercharging products with LLMs, custom RAG pipelines, and machine learning.',
       points: [
-        'MLOps-friendly experimentation pipelines',
-        'NLP-powered UX with LLMs',
-        'Data storytelling for actionable insights',
+        'LLM integration, OpenAI APIs, and custom RAG retrieval pipelines',
+        'Machine learning & deep learning with Python, TensorFlow, and Scikit-learn',
+        'FastAPI microservices for low-latency ML inference and React frontends',
       ],
     },
     {
       icon: FiUsers,
-      title: 'Human-centered collaboration',
-      description: 'Translating ideas into delightful, measurable outcomes with stakeholders.',
+      title: 'End-to-end product delivery',
+      description: 'Translating complex requirements into resilient architectures and measurable outcomes.',
       points: [
-        'Tight feedback loops with product & design',
-        'Mentoring on modern tooling & DevOps',
-        'Transparent communication across time zones',
+        'End-to-end workflows: patient onboarding, clinical history, and admin dashboards',
+        'Modern developer toolchain: Git, Linux (Ubuntu), Cursor, Postman, Jira',
+        'Agile execution with component libraries and responsive UI/UX',
       ],
     },
   ]
@@ -112,22 +112,22 @@ const About = () => {
               <div className="relative">
                 <div className="flex flex-wrap items-center gap-2 mb-5">
                   <span className="px-3 py-1 text-[10px] font-semibold uppercase tracking-[0.2em] text-primary-600 dark:text-secondary-400 bg-primary-500/10 dark:bg-secondary-500/10 rounded-full">
-                    MERN · AI/ML · DevOps
+                    React · TypeScript · Python · FastAPI · PostgreSQL
                   </span>
                   <span className="px-3 py-1 text-[10px] font-semibold uppercase tracking-[0.2em] text-gray-600 dark:text-gray-400 bg-gray-100 dark:bg-gray-800 rounded-full">
-                    Product-minded engineer
+                    AI/ML &amp; GenAI Integration
                   </span>
                 </div>
 
                 <div className="space-y-4 text-sm sm:text-base text-gray-600 dark:text-gray-300 leading-relaxed">
                   <p>
-                    I'm a Software Analyst at smartData Enterprises Inc, shaping intelligent platforms that fuse MERN-stack craftsmanship with AI-driven experiences.
+                    I'm an <strong className="text-gray-900 dark:text-white font-semibold">Associate Level - 1</strong> at <strong className="text-gray-900 dark:text-white font-semibold">smartData Enterprises Inc.</strong> (promoted from Software Analyst), building scalable web applications and AI-powered solutions.
                   </p>
                   <p>
-                    My playbook blends rigorous engineering with rapid experimentation — automating workflows, integrating MLOps pipelines, and launching features that make data approachable.
+                    With 1+ year of professional experience, I engineer end-to-end applications using React.js, TypeScript, Node.js, Python, FastAPI, and PostgreSQL. I specialize in designing RESTful APIs, optimizing relational and NoSQL databases, and integrating cutting-edge AI/ML technologies including LLMs, RAG pipelines, and OpenAI APIs.
                   </p>
                   <p>
-                    From enterprise dashboards to AI wellness products, I translate requirements into resilient architectures and measurable impact.
+                    My work spans healthcare platforms with HIPAA-aligned security (JWT, RBAC), clinical data extraction using NLP, and high-performance multi-tenant web applications.
                   </p>
                 </div>
 
@@ -216,12 +216,12 @@ const About = () => {
                     Currently at
                   </p>
                   <p className="text-sm font-semibold text-gray-900 dark:text-white">
-                    smartData Enterprises Inc, Mohali
+                    smartData Enterprises Inc · Sahibzada Ajit Singh Nagar
                   </p>
                 </div>
               </div>
               <p className="text-xs text-gray-600 dark:text-gray-400 leading-relaxed">
-                Delivering AI-augmented applications, streamlining DevOps, and architecting secure data flows.
+                Associate Level - 1 (Promoted from Software Analyst) · Developing full-stack apps and integrating LLMs, RAG pipelines, and OpenAI APIs.
               </p>
             </div>
           </motion.div>

@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="100%" height="100%">
+  <defs>
+    <linearGradient id="empowher_bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#140a1c"/>
+      <stop offset="50%" stop-color="#1e102a"/>
+      <stop offset="100%" stop-color="#0f0919"/>
+    </linearGradient>
+    <linearGradient id="roseAccent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ec4899"/>
+      <stop offset="100%" stop-color="#a855f7"/>
+    </linearGradient>
+    <linearGradient id="cardGrad2" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#281538" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#180d24" stop-opacity="0.95"/>
+    </linearGradient>
+    <filter id="glowPink" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="15" result="blur"/>
+      <feComposite in="SourceGraphic" in2="blur" operator="over"/>
+    </filter>
+  </defs>
+
+  <rect width="800" height="450" fill="url(#empowher_bg)"/>
+  
+  <!-- Subtle Grid -->
+  <g stroke="#4a2566" stroke-opacity="0.2" stroke-width="1">
+    <line x1="0" y1="90" x2="800" y2="90"/>
+    <line x1="0" y1="180" x2="800" y2="180"/>
+    <line x1="0" y1="270" x2="800" y2="270"/>
+    <line x1="0" y1="360" x2="800" y2="360"/>
+    <line x1="160" y1="0" x2="160" y2="450"/>
+    <line x1="320" y1="0" x2="320" y2="450"/>
+    <line x1="480" y1="0" x2="480" y2="450"/>
+    <line x1="640" y1="0" x2="640" y2="450"/>
+  </g>
+
+  <!-- Glowing background blobs -->
+  <circle cx="680" cy="110" r="140" fill="#ec4899" fill-opacity="0.16" filter="url(#glowPink)"/>
+  <circle cx="140" cy="350" r="130" fill="#a855f7" fill-opacity="0.18" filter="url(#glowPink)"/>
+
+  <!-- Main App Shell Mockup -->
+  <g transform="translate(60, 45)">
+    <rect width="680" height="360" rx="16" fill="url(#cardGrad2)" stroke="#58267a" stroke-width="1.5"/>
+    <rect width="680" height="46" rx="16" fill="#2d173f" fill-opacity="0.9"/>
+    <path d="M 0 46 L 680 46" stroke="#4c1d68" stroke-width="1"/>
+
+    <!-- Window dots -->
+    <circle cx="28" cy="23" r="5" fill="#f43f5e"/>
+    <circle cx="44" cy="23" r="5" fill="#fbbf24"/>
+    <circle cx="60" cy="23" r="5" fill="#34d399"/>
+
+    <!-- App Title & Domain -->
+    <text x="86" y="28" fill="#fdf2f8" font-family="system-ui, sans-serif" font-size="13" font-weight="700" letter-spacing="0.5">EmpowHER</text>
+    <rect x="175" y="14" width="200" height="18" rx="9" fill="#ec4899" fill-opacity="0.15" stroke="#ec4899" stroke-opacity="0.3"/>
+    <text x="185" y="27" fill="#f472b6" font-family="system-ui, sans-serif" font-size="9" font-weight="600">Women's Healthcare &amp; Wellness</text>
+
+    <!-- Partner Share Badge -->
+    <rect x="525" y="14" width="130" height="18" rx="9" fill="#a855f7" fill-opacity="0.15" stroke="#a855f7" stroke-opacity="0.3"/>
+    <text x="536" y="27" fill="#c084fc" font-family="system-ui, sans-serif" font-size="9" font-weight="600">❤ Partner Sync Active</text>
+
+    <!-- Left Column: Pregnancy Progress & Milestones -->
+    <rect x="25" y="65" width="280" height="270" rx="12" fill="#180d24" fill-opacity="0.8" stroke="#3b1953"/>
+    <text x="42" y="92" fill="#d8b4fe" font-family="system-ui, sans-serif" font-size="10" font-weight="700" letter-spacing="1">PREGNANCY TIMELINE &amp; VITALS</text>
+    
+    <!-- Week counter circle / card -->
+    <rect x="42" y="108" width="246" height="74" rx="10" fill="#29143d" stroke="#522271" stroke-width="0.8"/>
+    <circle cx="78" cy="145" r="24" fill="#ec4899" fill-opacity="0.15" stroke="#ec4899" stroke-width="2"/>
+    <text x="68" y="149" fill="#f472b6" font-family="system-ui, sans-serif" font-size="12" font-weight="800">W24</text>
+    <text x="115" y="137" fill="#fdf4ff" font-family="system-ui, sans-serif" font-size="12" font-weight="700">2nd Trimester · Week 24</text>
+    <text x="115" y="153" fill="#e9d5ff" font-family="system-ui, sans-serif" font-size="9.5">Baby size: Cantaloupe (~600g)</text>
+    <text x="115" y="167" fill="#a855f7" font-family="system-ui, sans-serif" font-size="8.5" font-weight="600">112 Days until expected due date</text>
+
+    <!-- Health checklist -->
+    <rect x="42" y="192" width="246" height="38" rx="8" fill="#241236" stroke="#451b61" stroke-width="0.8"/>
+    <circle cx="60" cy="211" r="7" fill="#10b981" fill-opacity="0.2"/>
+    <text x="56" y="214" fill="#34d399" font-family="system-ui, sans-serif" font-size="9">✓</text>
+    <text x="76" y="212" fill="#fdf4ff" font-family="system-ui, sans-serif" font-size="10" font-weight="600">Glucose Tolerance Screen (Completed)</text>
+
+    <rect x="42" y="238" width="246" height="38" rx="8" fill="#241236" stroke="#451b61" stroke-width="0.8"/>
+    <circle cx="60" cy="257" r="7" fill="#ec4899" fill-opacity="0.2"/>
+    <text x="57" y="260" fill="#f472b6" font-family="system-ui, sans-serif" font-size="9">★</text>
+    <text x="76" y="258" fill="#fdf4ff" font-family="system-ui, sans-serif" font-size="10" font-weight="600">Fetal Kick Counter: 18 kicks recorded</text>
+
+    <rect x="42" y="284" width="246" height="38" rx="8" fill="#241236" stroke="#451b61" stroke-width="0.8"/>
+    <circle cx="60" cy="303" r="7" fill="#a855f7" fill-opacity="0.2"/>
+    <text x="57" y="306" fill="#c084fc" font-family="system-ui, sans-serif" font-size="9">⏰</text>
+    <text x="76" y="304" fill="#fdf4ff" font-family="system-ui, sans-serif" font-size="10" font-weight="600">Next Obstetrician Ultrasound: Oct 14</text>
+
+    <!-- Right Column: Partner Collaboration & Health Logs -->
+    <rect x="325" y="65" width="330" height="270" rx="12" fill="#180d24" fill-opacity="0.8" stroke="#3b1953"/>
+    <text x="345" y="92" fill="#d8b4fe" font-family="system-ui, sans-serif" font-size="10" font-weight="700" letter-spacing="1">COLLABORATIVE PARTNER UPDATES</text>
+
+    <rect x="345" y="110" width="290" height="68" rx="10" fill="#29143d" stroke="#522271" stroke-width="0.8"/>
+    <text x="360" y="132" fill="#fdf2f8" font-family="system-ui, sans-serif" font-size="12" font-weight="700">Real-Time Shared Health Logs</text>
+    <rect x="560" y="120" width="63" height="18" rx="9" fill="#10b981" fill-opacity="0.2"/>
+    <text x="570" y="133" fill="#34d399" font-family="system-ui, sans-serif" font-size="9" font-weight="700">Encrypted</text>
+    <text x="360" y="152" fill="#d8b4fe" font-family="system-ui, sans-serif" font-size="9.5">Partner notified of symptom checks, dietary logs,</text>
+    <text x="360" y="166" fill="#a855f7" font-family="system-ui, sans-serif" font-size="8.5">and emotional wellness check-ins.</text>
+
+    <rect x="345" y="188" width="290" height="68" rx="10" fill="#29143d" stroke="#522271" stroke-width="0.8"/>
+    <text x="360" y="210" fill="#fdf2f8" font-family="system-ui, sans-serif" font-size="12" font-weight="700">Milestone Journal &amp; Notifications</text>
+    <rect x="560" y="198" width="63" height="18" rx="9" fill="#ec4899" fill-opacity="0.2"/>
+    <text x="568" y="211" fill="#f472b6" font-family="system-ui, sans-serif" font-size="9" font-weight="700">MySQL DB</text>
+    <text x="360" y="230" fill="#d8b4fe" font-family="system-ui, sans-serif" font-size="9.5">Automated trimester insights &amp; nutritional suggestions</text>
+    <text x="360" y="244" fill="#a855f7" font-family="system-ui, sans-serif" font-size="8.5">Integrated RESTful notifications system.</text>
+
+    <!-- Tech tags footer -->
+    <rect x="345" y="266" width="290" height="48" rx="8" fill="#251336" fill-opacity="0.8"/>
+    <text x="355" y="285" fill="#a855f7" font-family="system-ui, sans-serif" font-size="9" font-weight="600">STACK:</text>
+    <text x="400" y="285" fill="#f5d0fe" font-family="system-ui, sans-serif" font-size="9">React.js • Node.js • Express.js • MySQL • Tailwind CSS</text>
+    <text x="355" y="302" fill="#ec4899" font-family="system-ui, sans-serif" font-size="8.5" font-weight="600">● Secure Partner Collaboration &amp; Health Monitoring</text>
+  </g>
+</svg>

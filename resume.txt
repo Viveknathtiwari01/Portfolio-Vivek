@@ -1,69 +1,67 @@
 VIVEK NATH TIWARI
-Bettiah, Patna,Bihar, India | +91-6209464451 | viveknath62094@gmail.com | https://github.com/Viveknathtiwari01 |
-https://www.linkedin.com/in/vivek-nath-tiwari-a27156262/ |
++91 6209464451 | viveknathtiwari.dev@gmail.com | Mohali, Punjab, India | LinkedIn: https://www.linkedin.com/in/vivek-nath-tiwari-a27156262/ | Github: https://github.com/Viveknathtiwari01
+
+SUMMARY
+Full Stack Developer with 1+ year of professional experience building scalable web applications using React.js, TypeScript, Node.js, Python, FastAPI, and PostgreSQL. Experienced in developing RESTful APIs, designing database solutions, and integrating AI/ML technologies, including LLMs, RAG pipelines, and OpenAI APIs. Skilled in end-to-end application development, authentication, API security, and deployment. Passionate about building scalable, secure, and AI-powered solutions to solve real-world business challenges.
+
+TECHNICAL SKILLS
+• Programming Languages: JavaScript (ES6+), TypeScript, Python
+• Frontend Development: React.js, Next.js, HTML5, CSS3, Bootstrap, Tailwind CSS, Axios
+• Backend Development & Frameworks: Node.js, Express.js, FastAPI, RESTful APIs, Swagger, MVC Architecture
+• Databases & ORMs: PostgreSQL, MySQL, MongoDB, Prisma
+• AI/ML & Generative AI: Machine Learning, Deep Learning, TensorFlow, NumPy, Pandas, Matplotlib, RAG, LLM Integration, OpenAI APIs, Model Fine-Tuning, Feature Engineering
+• Authentication, Authorization & API Security: JWT, RBAC, Authentication & Authorization, API Security
+• DevOps, Deployment & Tools: Git, GitHub, Vercel, Linux (Ubuntu), VS Code, Cursor, Antigravity, Lovable, Postman, Jira
+
+KEY PROJECTS
+CareWays – AI-Powered Oncology Intelligence Platform
+Domain: Healthcare Technology / Oncology AI
+• Developed end-to-end patient workflows, including onboarding, medical history collection, cancer information management, service selection, document management, and care preferences.
+• Integrated AI/LLM-powered treatment pathway matching to recommend suitable healthcare institutions and physicians based on patient profiles and clinical data.
+• Developed RESTful API integrations, managed PostgreSQL databases, enhanced administrative dashboards, and implemented HIPAA-aligned security measures, including JWT authentication, RBAC, and secure patient data handling.
+
+EmpowHER – Women's Healthcare & Wellness Platform
+Domain: Healthcare / Women's Wellness
+• Contributed to developing a women's healthcare platform focused on pregnancy tracking, health monitoring, and partner collaboration.
+• Developed backend functionalities and integrated MySQL database operations to manage health updates, pregnancy milestones, and user information.
+• Enhanced application features to enable users to track pregnancy progress and securely share health updates with their partners.
+
+Cozyspace – Property & Service Management Platform
+Domain: Property Management / E-commerce
+• Contributed to the development of a Kuwait-based property & service management platform connecting customers with service providers.
+• Developed frontend features and integrated backend RESTful APIs to support property management, service coordination, and seamless user interactions.
+• Worked with MySQL DB operations and developed scalable application components to support efficient data management and responsive user experiences.
+
+smartClinix – Machine Learning-Based Healthcare Insights System
+Domain: AI/ML Healthcare
+• Developed an intelligent healthcare analysis system leveraging Machine Learning and NLP to process medical data, extract relevant clinical information, and generate structured insights.
+• Implemented data preprocessing, feature engineering, and ML classification models to analyze healthcare datasets and predict potential risk categories based on input features.
+• Built FastAPI-based REST endpoints to integrate ML models with a React.js frontend, enabling data submission, model inference, and visualization of prediction results.
+
+PROFESSIONAL EXPERIENCE
+smartData Enterprises Inc. (Full-time · 1 yr 2 mos) | Sahibzada Ajit Singh Nagar, Punjab, India
+• Associate Level - 1 (Oct 2026 – Present · 2 mos) [Promoted]
+  - Develop full-stack applications using React.js, TypeScript, Node.js, Python, FastAPI, and PostgreSQL.
+  - Develop RESTful APIs and integrate AI/ML solutions, including LLMs, RAG pipelines, and OpenAI APIs.
+  - Architect secure database solutions, HIPAA-aligned security measures, and enterprise patient workflows.
+• Software Analyst (Oct 2025 – Oct 2026 · 1 yr 1 mo)
+  - Developed responsive web applications and RESTful APIs with React.js, Node.js, and Python.
+  - Collaborated on database management, frontend-backend integrations, and AI feature prototyping.
+
+AI/ML Trainee | KarvaTech Solutions (Mar 2025 – Aug 2025 · 6 mos) | Lucknow, Uttar Pradesh
+• Developed and evaluated machine learning and deep learning models using Python, Scikit-learn, and TensorFlow.
+• Performed data preprocessing, feature engineering, model training, evaluation, and hyperparameter tuning.
+
+Full Stack Developer Intern | KarvaTech Solutions (Sep 2024 – Mar 2025) | Lucknow, Uttar Pradesh
+• Developed responsive web applications using React.js, JavaScript, HTML, and CSS.
+• Developed RESTful APIs using Node.js and Express.js and contributed to application testing, debugging, and deployment.
 
 EDUCATION
+Master of Computer Applications (MCA) (Aug 2023 – Aug 2025)
+Dr. A. P. J. Abdul Kalam Technical University, Lucknow, Uttar Pradesh | CGPA: 8.68/10 (Gold Medalist)
 
-Masters of Computer Applications(MCA)
-      Dr. A. P. J. Abdul Kalam Technical University, Uttar Pradesh, Lucknow        August 2023-Present Lucknow, India
-      • CGPA: 8.48 (3rd Sem aggragate)
+Bachelor of Computer Applications (BCA) (Jul 2019 – Dec 2022)
+Patna University, Patna, Bihar | CGPA: 8.71/10
 
-Bachelors Of Computer Applications
-      Patna university, Patna College, Bihar   July 2019-December 2022 Patna, India
-      • CGPA: 8.71/10
-
-Intermediate, 12th   July 2017-March 2019 Bihar, India
-      GOVT Shri Harihar High School Patilar
-      • Percentage: 81.6 %
-
-Secondary School, 10th  June 2017 Bihar, India
-     Shri Harihar High School Patilar
-     • Percentage: 85.4 %
-     • Mathematics: 100/100
-TECHNICAL SKILLS
-
-
-• Programming Languages: C,Java, Python, SQL, HTML,CSS, JavaScript, Bootstrap, Node js, React, Express, AI/ML
-• Frameword: Skite-learn, tensorflow, pandas, Numpy, matplotlib
- DataBase: My SQL, Oracle, MongoDb
-• Tools: Git, Github, VS code
-
-
-EXPERIENCE
-
-Full Stack Developer Intern (KarvaTech Solutions, Lucknow) (Paid Internship)
-Successfully completed 6 months of hands-on experience, contributing to automation and design-
-focused projects.
-• Designed and built a product catalog page and a responsive website for Coromass Crop Care
-Industries.
-• Created a CRM system for LBSIMDS, streamlining operations and improving data management
-efficiency.
-
-Web Developer Intern (SoftPro India Computer Technology, Lucknow)
-• Leamed and implemented new technologies to develop responsive and mobile-friendly web applica
-• Worked on small-scale projects, gaining practical experience in web development and enhancing
-problem-solving skills.
-Built a strong foundation in full-stack development by applying modern tools and frameworks.
-
-
-PROJECTS
-
-Weather App
-• Developed a weather forecast web application using HTML, CSS, and JavaScript.
-• Implemented a responsive design.
-Utilized the OpenWeatherMap API to fetch real-time weather data based on user input (city name).
-• Handled errors and provided feedback to the user incase of invalid city names or API request failures.
-
-MyContacts
-• Backend Application using Node.js and Express-js
-• RESTful APIs, middleware integration for authentication, validation, and error handling were
-implemented.
-• CURD operation is used on MongoDB database, Ocrypt used for password storing.
-Secure user authentication and data manipulation using JsonWebToken.
-Express-async-handler used for error handling through middleware.
-
-Whatsapp-Chat-Analyzer using Machine Learning
-
-Movies Prdidiction using MAchine Learning
-
-AI-Intervier using.
+ADDITIONAL INFORMATION
+• Languages: English, Hindi

@@ -1,102 +1,145 @@
 "use client";
 
 import { motion } from "framer-motion";
-import { FaBriefcase, FaMapMarkerAlt } from "react-icons/fa";
+import { FaBuilding, FaMapMarkerAlt, FaExternalLinkAlt, FaLevelUpAlt } from "react-icons/fa";
+
+interface Position {
+  title: string;
+  period: string;
+  duration: string;
+  employmentType?: string;
+  isPromoted?: boolean;
+  description: string[];
+  skills: string[];
+}
+
+interface CompanyExperience {
+  company: string;
+  companyUrl?: string;
+  location: string;
+  employmentType: string;
+  workArrangement: string;
+  totalDuration: string;
+  overallPeriod: string;
+  positions: Position[];
+}
 
 const Experience = () => {
-  const calculateMonthsBetween = (startDate: Date, endDate: Date): number => {
-    return (endDate.getFullYear() - startDate.getFullYear()) * 12 +
-      (endDate.getMonth() - startDate.getMonth()) + 1;
-  };
-
-  const parseDateString = (dateStr: string): Date | null => {
-    const months: Record<string, number> = {
-      Jan: 0, Feb: 1, Mar: 2, Apr: 3, May: 4, Jun: 5,
-      Jul: 6, Aug: 7, Sep: 8, Oct: 9, Nov: 10, Dec: 11,
-    };
-    const [month, year] = dateStr.split(" ");
-    if (months[month] !== undefined && !isNaN(Number(year))) {
-      return new Date(Number(year), months[month], 1);
-    }
-    return null;
-  };
-
-  const formatDuration = (period: string, startDateStr?: string): string => {
-    if (period.includes("Present") && startDateStr) {
-      const months = calculateMonthsBetween(new Date(startDateStr), new Date());
-      return `${months} mo${months !== 1 ? "s" : ""}`;
-    }
-    const [start, end] = period.split(" - ");
-    if (start && end) {
-      const s = parseDateString(start);
-      const e = end === "Present" ? new Date() : parseDateString(end);
-      if (s && e) {
-        const months = calculateMonthsBetween(s, e);
-        return `${months} mo${months !== 1 ? "s" : ""}`;
-      }
-    }
-    return "";
-  };
-
-  const experiences = [
+  const experiences: CompanyExperience[] = [
     {
-      title: "Associate Software Analyst",
-      company: "smartData Enterprises Inc",
-      location: "Mohali, Punjab",
-      period: "Oct 2025 - Present",
-      startDate: "2025-10-06",
-      description: [
-        "Developing enterprise-level apps using MERN stack with scalable, efficient architecture.",
-        "Implementing AI/ML models into production to enhance UX and business intelligence.",
-        "Collaborating with cross-functional teams on robust backend services and REST APIs.",
-        "Optimizing performance and enforcing quality through code reviews and best practices.",
-        "Working with CI/CD pipelines, containerization, and modern DevOps tooling.",
+      company: "smartData Enterprises Inc.",
+      companyUrl: "https://www.linkedin.com/company/562355/",
+      location: "Sahibzada Ajit Singh Nagar, Punjab, India",
+      employmentType: "Full-time",
+      workArrangement: "On-site",
+      totalDuration: "1 yr 2 mos",
+      overallPeriod: "Oct 2025 – Present",
+      positions: [
+        {
+          title: "Associate Level - 1",
+          period: "Oct 2026 – Present",
+          duration: "2 mos",
+          employmentType: "Full-time",
+          isPromoted: true,
+          description: [
+            "Promoted to Associate Level - 1, leading full-stack application development using React.js, TypeScript, Node.js, Python, FastAPI, and PostgreSQL.",
+            "Architecting and deploying AI/ML solutions, including LLMs, RAG pipelines, and OpenAI API integrations for production systems.",
+            "Directing database schema design, high-performance query optimization, and HIPAA-aligned security protocols (JWT authentication and RBAC).",
+            "Overseeing end-to-end patient workflows and real-time medical data insights across flagship enterprise platforms.",
+          ],
+          skills: [
+            "React.js",
+            "TypeScript",
+            "Python",
+            "FastAPI",
+            "PostgreSQL",
+            "LLMs",
+            "RAG Pipelines",
+            "OpenAI APIs",
+            "JWT / RBAC",
+            "System Architecture",
+          ],
+        },
+        {
+          title: "Software Analyst",
+          period: "Oct 2025 – Oct 2026",
+          duration: "1 yr 1 mo",
+          employmentType: "Full-time",
+          description: [
+            "Engineered responsive full-stack modules and RESTful APIs using React.js, Node.js, Express.js, and Python.",
+            "Collaborated with cross-functional teams to build property and healthcare platforms with MySQL and PostgreSQL database operations.",
+            "Implemented client-side features, automated data validation, and integrated machine learning inference endpoints.",
+            "Participated in agile sprints, code reviews, and DevOps deployment workflows via Linux and Git.",
+          ],
+          skills: [
+            "React.js",
+            "Node.js",
+            "Express.js",
+            "RESTful APIs",
+            "MySQL",
+            "PostgreSQL",
+            "Python",
+            "Git",
+            "Agile / Jira",
+          ],
+        },
       ],
-      skills: ["MERN Stack", "AI/ML", "REST APIs", "Microservices", "Docker", "AWS"],
     },
     {
-      title: "AI/ML Trainee (Full Stack)",
-      company: "SmartData + KarvaTech Solutions",
-      location: "Lucknow",
-      period: "Feb 2025 - Jun 2025",
-      startDate: "2025-02-01",
-      description: [
-        "Completed a 5-month intensive program blending full-stack web dev with AI/ML techniques.",
-        "Built web applications using Python, Streamlit, Flask, and integrated ML models.",
-        "Applied TensorFlow, Scikit-learn, and NLP libraries for predictive and text-based AI solutions.",
-      ],
-      skills: ["Python", "ML", "Streamlit", "Flask", "TensorFlow", "NLP"],
-    },
-    {
-      title: "Full Stack Developer Intern",
       company: "KarvaTech Solutions",
-      location: "Lucknow",
-      period: "Sep 2024 - Mar 2025",
-      startDate: "2024-09-01",
-      description: [
-        "Built a responsive product catalog for Coromass Crop Care Industries.",
-        "Developed a custom CRM for LBSIMDS to optimize lead management and automate workflows.",
-        "Worked across the full lifecycle — from UI design to backend integration.",
+      location: "Lucknow, Uttar Pradesh, India",
+      employmentType: "Internship & Training",
+      workArrangement: "On-site",
+      totalDuration: "1 yr",
+      overallPeriod: "Sep 2024 – Aug 2025",
+      positions: [
+        {
+          title: "AI/ML Trainee",
+          period: "Mar 2025 – Aug 2025",
+          duration: "6 mos",
+          employmentType: "Trainee",
+          description: [
+            "Developed and evaluated machine learning and deep learning models using Python, Scikit-learn, and TensorFlow.",
+            "Performed data preprocessing, feature engineering, model training, evaluation, and hyperparameter tuning.",
+            "Constructed classification and NLP models to process complex healthcare datasets and extract clinical insights.",
+          ],
+          skills: [
+            "Python",
+            "Scikit-learn",
+            "TensorFlow",
+            "Feature Engineering",
+            "Deep Learning",
+            "Data Preprocessing",
+            "Hyperparameter Tuning",
+          ],
+        },
+        {
+          title: "Full Stack Developer Intern",
+          period: "Sep 2024 – Mar 2025",
+          duration: "7 mos",
+          employmentType: "Internship",
+          description: [
+            "Developed responsive web applications using React.js, JavaScript, HTML, and CSS.",
+            "Developed RESTful APIs using Node.js and Express.js and contributed to application testing, debugging, and deployment.",
+            "Built responsive client modules, custom product catalogs, and administrative management workflows.",
+          ],
+          skills: [
+            "React.js",
+            "JavaScript",
+            "Node.js",
+            "Express.js",
+            "RESTful APIs",
+            "HTML5 / CSS3",
+            "Testing & Debugging",
+            "Deployment",
+          ],
+        },
       ],
-      skills: ["React", "Node.js", "MongoDB", "Express", "REST APIs"],
-    },
-    {
-      title: "Web Developer Intern",
-      company: "SoftPro India",
-      location: "Lucknow",
-      period: "Feb 2024 - May 2024",
-      startDate: "2024-02-01",
-      description: [
-        "Developed responsive, mobile-friendly web applications with modern technologies.",
-        "Gained practical full-stack experience and problem-solving skills on real projects.",
-      ],
-      skills: ["HTML5", "CSS3", "JavaScript", "Bootstrap"],
     },
   ];
 
   return (
     <section id="experience" className="section-experience section-accent relative py-20 overflow-hidden">
-
       <div className="section-container relative z-10">
         {/* Section header */}
         <motion.div
@@ -107,94 +150,150 @@ const Experience = () => {
           className="text-center mb-16"
         >
           <span className="section-badge">Experience</span>
-          <h2 className="section-title">Career Journey</h2>
+          <h2 className="section-title">Career Progression</h2>
           <div className="section-divider" />
           <p className="section-subtitle">
-            Key roles and achievements across my professional timeline.
+            Timeline of professional growth, promotions, and engineering impact.
           </p>
         </motion.div>
 
-        {/* Timeline */}
-        <div className="relative max-w-4xl mx-auto">
-          {/* Vertical line */}
-          <div className="absolute left-4 sm:left-6 top-0 bottom-0 w-px bg-gradient-to-b from-primary-500/40 via-gray-200 dark:via-gray-700 to-secondary-500/40" />
+        {/* Outer timeline container */}
+        <div className="relative max-w-4xl mx-auto space-y-12">
+          {experiences.map((exp, companyIndex) => (
+            <motion.div
+              key={exp.company}
+              initial={{ opacity: 0, y: 24 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true, margin: "-80px" }}
+              transition={{ duration: 0.45, delay: companyIndex * 0.1 }}
+              className="glass-card p-6 sm:p-8 relative overflow-hidden"
+            >
+              {/* Left accent color strip */}
+              <div className="absolute top-0 left-0 w-1.5 h-full bg-gradient-to-b from-indigo-500 to-violet-600 rounded-l-2xl" />
 
-          <div className="space-y-10">
-            {experiences.map((exp, index) => {
-              const duration = formatDuration(exp.period, exp.startDate);
-              return (
-                <motion.div
-                  key={index}
-                  initial={{ opacity: 0, y: 24 }}
-                  whileInView={{ opacity: 1, y: 0 }}
-                  viewport={{ once: true, margin: "-80px" }}
-                  transition={{ duration: 0.4, delay: index * 0.08 }}
-                  className="relative pl-12 sm:pl-16"
-                >
-                  {/* Timeline dot */}
-                  <span className="absolute left-1.5 sm:left-3.5 top-2 inline-flex h-6 w-6 items-center justify-center rounded-full bg-white dark:bg-gray-900 border-2 border-primary-500 dark:border-secondary-500 shadow-sm">
-                    <FaBriefcase className="w-2.5 h-2.5 text-primary-600 dark:text-secondary-400" />
+              {/* Company Header (LinkedIn style) */}
+              <div className="flex flex-col md:flex-row md:items-start md:justify-between gap-4 pb-6 border-b border-gray-100 dark:border-gray-800">
+                <div className="flex items-start gap-3.5">
+                  <div className="relative h-12 w-12 rounded-xl bg-indigo-50 dark:bg-indigo-500/10 border border-indigo-100 dark:border-indigo-500/20 flex items-center justify-center flex-shrink-0 text-indigo-600 dark:text-indigo-400 shadow-sm">
+                    <FaBuilding className="w-5 h-5" />
+                  </div>
+                  <div>
+                    <div className="flex items-center gap-2">
+                      <h3 className="font-jakarta text-lg sm:text-xl font-bold text-gray-900 dark:text-white">
+                        {exp.company}
+                      </h3>
+                      {exp.companyUrl && (
+                        <a
+                          href={exp.companyUrl}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="text-gray-400 hover:text-indigo-600 dark:hover:text-indigo-400 transition-colors"
+                          aria-label={`View ${exp.company} on LinkedIn`}
+                        >
+                          <FaExternalLinkAlt className="w-3.5 h-3.5" />
+                        </a>
+                      )}
+                    </div>
+                    <div className="flex flex-wrap items-center gap-x-2 gap-y-1 mt-1 text-xs text-gray-600 dark:text-gray-400">
+                      <span className="font-semibold text-indigo-600 dark:text-indigo-400">
+                        {exp.employmentType}
+                      </span>
+                      <span>•</span>
+                      <span>{exp.totalDuration}</span>
+                      <span>•</span>
+                      <span className="inline-flex items-center gap-1">
+                        <FaMapMarkerAlt className="text-[10px]" />
+                        {exp.location}
+                      </span>
+                      <span>•</span>
+                      <span className="px-2 py-0.5 rounded-full text-[10px] bg-gray-100 dark:bg-gray-800 font-medium">
+                        {exp.workArrangement}
+                      </span>
+                    </div>
+                  </div>
+                </div>
+
+                <div className="flex items-center gap-2 self-start">
+                  <span className="px-3 py-1.5 text-xs font-bold uppercase tracking-wider text-indigo-700 dark:text-indigo-300 bg-indigo-50 dark:bg-indigo-500/10 border border-indigo-100 dark:border-indigo-500/20 rounded-full whitespace-nowrap shadow-sm">
+                    {exp.overallPeriod}
                   </span>
+                </div>
+              </div>
 
-                  {/* Card */}
-                  <div className="glass-card p-5 sm:p-6">
-                    <div className="absolute top-0 left-0 w-1 h-full bg-gradient-to-b from-primary-500 to-secondary-500 rounded-l-2xl" />
+              {/* Nested Positions Timeline (LinkedIn style progression) */}
+              <div className="relative pt-6 pl-2 sm:pl-4">
+                {/* Continuous vertical connector between positions */}
+                {exp.positions.length > 1 && (
+                  <div className="absolute left-[15px] sm:left-[23px] top-10 bottom-10 w-[2px] bg-gradient-to-b from-indigo-500 via-indigo-400 to-gray-200 dark:to-gray-700" />
+                )}
 
-                    <div className="flex flex-col sm:flex-row sm:items-start sm:justify-between gap-2 mb-4">
-                      <div>
-                        <h3 className="font-jakarta text-base sm:text-lg font-bold text-gray-900 dark:text-white">
-                          {exp.title}
-                        </h3>
-                        <div className="flex flex-wrap items-center gap-x-2 gap-y-1 mt-1 text-sm">
-                          <span className="font-medium text-primary-600 dark:text-secondary-400">
-                            {exp.company}
+                <div className="space-y-8">
+                  {exp.positions.map((pos, posIndex) => (
+                    <div key={pos.title} className="relative pl-8 sm:pl-10">
+                      {/* Node Indicator on Timeline */}
+                      <div className="absolute left-0 top-1.5 flex items-center justify-center">
+                        {pos.isPromoted ? (
+                          <span className="relative flex h-6 w-6 items-center justify-center rounded-full bg-indigo-600 text-white shadow-md ring-4 ring-indigo-100 dark:ring-indigo-950">
+                            <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-indigo-400 opacity-40" />
+                            <FaLevelUpAlt className="w-2.5 h-2.5 rotate-90" />
                           </span>
-                          <span className="text-gray-300 dark:text-gray-600">•</span>
-                          <span className="flex items-center text-xs text-gray-600 dark:text-gray-400">
-                            <FaMapMarkerAlt className="mr-1 text-[10px]" />
-                            {exp.location}
-                          </span>
-                        </div>
-                      </div>
-
-                      <div className="flex items-center gap-2">
-                        <span className="px-3 py-1 text-[10px] font-semibold uppercase tracking-[0.15em] text-primary-600 dark:text-secondary-400 bg-primary-500/10 dark:bg-secondary-500/10 rounded-full whitespace-nowrap">
-                          {exp.period}
-                        </span>
-                        {duration && (
-                          <span className="px-2 py-1 text-[10px] font-medium text-gray-600 dark:text-gray-400 bg-gray-100 dark:bg-gray-800 rounded-full whitespace-nowrap">
-                            {duration}
-                          </span>
+                        ) : (
+                          <span className="h-4 w-4 rounded-full border-2 border-indigo-500 dark:border-indigo-400 bg-white dark:bg-gray-900 shadow-sm" />
                         )}
                       </div>
-                    </div>
 
-                    <div className="space-y-2">
-                      {exp.description.map((item, i) => (
-                        <div key={i} className="flex items-start gap-2">
-                          <span className="mt-2 h-1.5 w-1.5 rounded-full bg-primary-500/60 dark:bg-secondary-500/60 flex-shrink-0" />
-                          <p className="text-sm text-gray-600 dark:text-gray-300">{item}</p>
+                      {/* Position Header */}
+                      <div className="flex flex-col sm:flex-row sm:items-baseline sm:justify-between gap-1 mb-2">
+                        <div className="flex items-center gap-2 flex-wrap">
+                          <h4 className="font-jakarta text-base sm:text-lg font-bold text-gray-900 dark:text-white">
+                            {pos.title}
+                          </h4>
+                          {pos.isPromoted && (
+                            <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full text-[10px] font-extrabold uppercase tracking-widest bg-gradient-to-r from-emerald-500 to-teal-500 text-white shadow-sm">
+                              Promoted
+                            </span>
+                          )}
                         </div>
-                      ))}
-                    </div>
+                        <div className="flex items-center gap-2 text-xs">
+                          <span className="font-semibold text-gray-800 dark:text-gray-200">
+                            {pos.period}
+                          </span>
+                          <span className="text-gray-400">•</span>
+                          <span className="text-indigo-600 dark:text-indigo-400 font-medium">
+                            {pos.duration}
+                          </span>
+                        </div>
+                      </div>
 
-                    <div className="mt-5 pt-4 border-t border-gray-100 dark:border-gray-700">
-                      <div className="flex flex-wrap gap-1.5">
-                        {exp.skills.map((skill, i) => (
+                      {/* Role Descriptions */}
+                      <div className="space-y-1.5 mt-3">
+                        {pos.description.map((item, i) => (
+                          <div key={i} className="flex items-start gap-2">
+                            <span className="mt-2 h-1.5 w-1.5 rounded-full bg-indigo-500/70 flex-shrink-0" />
+                            <p className="text-sm text-gray-600 dark:text-gray-300 leading-relaxed">
+                              {item}
+                            </p>
+                          </div>
+                        ))}
+                      </div>
+
+                      {/* Skills Badges */}
+                      <div className="mt-4 pt-3 flex flex-wrap gap-1.5">
+                        {pos.skills.map((skill, i) => (
                           <span
                             key={i}
-                            className="px-2.5 py-1 text-[10px] font-semibold bg-indigo-50 dark:bg-indigo-500/10 text-indigo-700 dark:text-indigo-300 rounded-full border border-indigo-100 dark:border-indigo-500/20"
+                            className="px-2.5 py-1 text-[10px] font-semibold bg-gray-50 dark:bg-gray-800/80 text-gray-700 dark:text-gray-300 rounded-md border border-gray-200/80 dark:border-gray-700/80"
                           >
                             {skill}
                           </span>
                         ))}
                       </div>
                     </div>
-                  </div>
-                </motion.div>
-              );
-            })}
-          </div>
+                  ))}
+                </div>
+              </div>
+            </motion.div>
+          ))}
         </div>
       </div>
     </section>
