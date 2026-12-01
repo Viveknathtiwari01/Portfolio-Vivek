@@ -43,7 +43,7 @@ const Contact = () => {
   }
 
   const socialLinks = [
-    { name: 'Download Resume', icon: FaFileDownload, href: '/Resume.pdf', download: 'Vivek_Nath_Tiwari_Resume.pdf' },
+    { name: 'Download Resume', icon: FaFileDownload, href: '/Resume.pdf', download: 'Vivek_Resume_Nov_26.pdf' },
     { name: 'Email', icon: FaEnvelope, href: 'mailto:viveknathtiwari.dev@gmail.com' },
     { name: 'GitHub', icon: FaGithub, href: 'https://github.com/Viveknathtiwari01' },
     { name: 'LinkedIn', icon: FaLinkedin, href: 'https://www.linkedin.com/in/vivek-nath-tiwari-a27156262/' },

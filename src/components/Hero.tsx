@@ -98,7 +98,7 @@ const Hero = () => {
               <a
                 href="/Resume.pdf"
                 className="button-secondary"
-                download="Vivek_Nath_Tiwari_Resume.pdf"
+                download="Vivek_Resume_Nov_26.pdf"
               >
                 Download résumé
               </a>
