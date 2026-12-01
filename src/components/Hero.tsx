@@ -137,7 +137,7 @@ const Hero = () => {
             <div className="relative rounded-3xl overflow-hidden border border-gray-200 dark:border-gray-700 bg-white dark:bg-gray-900/70 shadow-xl">
               <div className="relative aspect-[4/5]">
                 <Image
-                  src="/vivek_1.jpg"
+                  src="/vivek-01.jpeg"
                   alt="Vivek Nath Tiwari"
                   fill
                   className="object-cover"

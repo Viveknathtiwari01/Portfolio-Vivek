@@ -197,7 +197,7 @@ const About = () => {
               <div className="absolute inset-0 bg-transparent dark:bg-gradient-to-tr dark:from-primary-500/15 dark:via-transparent dark:to-secondary-500/20" />
               <div className="relative aspect-[4/5]">
                 <Image
-                  src="/profile_3.jpg"
+                  src="/vivek-prof.jpeg"
                   alt="Vivek Nath Tiwari"
                   fill
                   className="object-cover"

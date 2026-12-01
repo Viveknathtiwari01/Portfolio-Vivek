@@ -74,7 +74,7 @@ src/
 ## Customization
 
 1. Update your personal information in the components
-2. Replace `public/vivek_1.jpg` with your profile picture
+2. Replace `public/vivek-01.jpeg` with your profile picture
 3. Update the resume file in the public directory
 4. Modify the color scheme in `tailwind.config.js`
 5. Add your own projects in the `Projects.tsx` component
