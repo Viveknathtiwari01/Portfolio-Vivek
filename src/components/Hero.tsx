@@ -70,11 +70,11 @@ const Hero = () => {
             <div className="space-y-4">
               <h1 className="font-jakarta text-4xl sm:text-5xl lg:text-[3.25rem] font-bold text-gray-900 dark:text-white leading-[1.12]">
                 Building{' '}
-                <span className="text-gradient">AI-native</span>{' '}
-                & scalable web applications.
+                <span className="text-gradient">Intelligent Systems</span>{' '}
+                Through Modern Engineering.
               </h1>
               <p className="text-base sm:text-lg text-gray-500 dark:text-gray-400 leading-relaxed max-w-xl">
-                Full Stack Developer with 1+ year of professional experience building scalable web apps with React.js, TypeScript, Node.js, Python, FastAPI, and PostgreSQL — integrating LLMs, RAG pipelines, and OpenAI APIs.
+                Full Stack Developer with 2+ year of professional experience designing, developing, and scaling modern web applications and AI-powered solutions. Combining expertise in frontend engineering, backend architecture, database management, and AI integration to transform complex ideas into scalable, production-ready products.
               </p>
             </div>
 
