@@ -6,7 +6,7 @@ import { FiCpu, FiGlobe, FiZap } from 'react-icons/fi'
 
 const Hero = () => {
   const stats = [
-    { label: 'Years Experience', value: '1+' },
+    { label: 'Years Experience', value: '2+' },
     { label: 'Key Projects Built', value: '8+' },
     { label: 'Academic Standing', value: 'Gold Medal' },
   ]
