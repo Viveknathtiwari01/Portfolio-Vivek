@@ -128,7 +128,50 @@ const Projects = () => {
       github: "https://github.com/Viveknathtiwari01/Personalized-health-website",
       live: "https://wellnex.vercel.app/",
       image: "/projects/FitFussion.png",
-    },
+    },   
+{
+  title: "BRDP Mahavidyalaya – Institutional Website",
+  domain: "Education Technology / Web Development",
+  categories: ["Key Projects", "Full Stack", "Web Development"],
+  featured: true,
+  description:
+    "Designed and developed a comprehensive institutional website for Bhupram Dharmeshwar Prasad Mahavidyalaya, providing students and visitors with a centralized platform to explore academic programs, admissions, faculty, campus information, and institutional resources. Implemented responsive layouts, structured content sections, and user-friendly navigation to improve accessibility and the overall digital presence of the institution.",
+  highlights: [
+    "Institutional website with dedicated academic, admission, and student resource sections",
+    "Dynamic content sections for faculty, announcements, committees, and campus galleries",
+    "Responsive design with accessible navigation and structured information architecture",
+  ],
+  techStack: [
+    { name: "React.js", icon: SiReact, color: "#61DAFB" },
+    { name: "TypeScript", icon: SiTypescript, color: "#3178C6" },
+    { name: "Tailwind CSS", icon: SiTailwindcss, color: "#38BDF8" },
+  ],
+  image: "/projects/brdp01.png",
+},
+    
+{
+  title: "CareerShift – AI-Powered Career Development Platform",
+  domain: "AI / SaaS / Career Technology",
+  categories: ["Key Projects", "AI/ML & GenAI", "Full Stack"],
+  featured: true,
+  description:
+    "Contributed to the development of an AI-powered career development platform designed to help professionals navigate the evolving world of work. Built modern, responsive user interfaces and backend integrations, combining full-stack engineering with AI-driven capabilities to create intelligent career development experiences. Focused on scalable application architecture, seamless API integration, and practical AI-powered workflows.",
+  highlights: [
+    "Developed responsive and modern application interfaces using React.js and TypeScript",
+    "Integrated AI capabilities and LLM-powered workflows into career-focused experiences",
+    "Contributed to scalable application architecture and backend API integrations",
+    "Built a technology-driven platform around the Build, Bot, and Blend approach",
+  ],
+  techStack: [
+    { name: "React.js", icon: SiReact, color: "#61DAFB" },
+    { name: "TypeScript", icon: SiTypescript, color: "#3178C6" },
+    { name: "Vite", icon: SiVite, color: "#646CFF" },
+    { name: "Tailwind CSS", icon: SiTailwindcss, color: "#38BDF8" },
+    { name: "Node.js", icon: SiNodedotjs, color: "#5FA04E" },
+    { name: "OpenAI", icon: SiOpenai, color: "#10A37F" },
+  ],
+  image: "/projects/careershift.png",
+},
     {
       title: "WhatsApp Chat Analysis — AI Insight Tool",
       domain: "NLP & Sentiment Analytics",
