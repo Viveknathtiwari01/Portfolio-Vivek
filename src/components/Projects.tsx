@@ -146,7 +146,6 @@ const Projects = () => {
     { name: "TypeScript", icon: SiTypescript, color: "#3178C6" },
     { name: "Tailwind CSS", icon: SiTailwindcss, color: "#38BDF8" },
   ],
-  image: "/projects/brdp01.png",
 },
     
 {
@@ -170,7 +169,6 @@ const Projects = () => {
     { name: "Node.js", icon: SiNodedotjs, color: "#5FA04E" },
     { name: "OpenAI", icon: SiOpenai, color: "#10A37F" },
   ],
-  image: "/projects/careershift.png",
 },
     {
       title: "WhatsApp Chat Analysis — AI Insight Tool",
