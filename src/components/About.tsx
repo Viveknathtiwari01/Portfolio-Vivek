@@ -13,7 +13,7 @@ const About = () => {
   const [isGoalsModalOpen, setIsGoalsModalOpen] = useState(false)
 
   const stats = [
-    { value: '1+ Yr', label: 'Professional Experience' },
+    { value: '2+ Yr', label: 'Professional Experience' },
     { value: '8+', label: 'Production & AI Projects' },
     { value: 'Gold', label: 'Medalist · MCA Rank 1' },
   ]
@@ -124,7 +124,7 @@ const About = () => {
                     I'm an <strong className="text-gray-900 dark:text-white font-semibold">Associate Level - 1</strong> at <strong className="text-gray-900 dark:text-white font-semibold">smartData Enterprises Inc.</strong> (promoted from Software Analyst), building scalable web applications and AI-powered solutions.
                   </p>
                   <p>
-                    With 1+ year of professional experience, I engineer end-to-end applications using React.js, TypeScript, Node.js, Python, FastAPI, and PostgreSQL. I specialize in designing RESTful APIs, optimizing relational and NoSQL databases, and integrating cutting-edge AI/ML technologies including LLMs, RAG pipelines, and OpenAI APIs.
+                    With 2+ year of professional experience, I engineer end-to-end applications using React.js, TypeScript, Node.js, Python, FastAPI, and PostgreSQL. I specialize in designing RESTful APIs, optimizing relational and NoSQL databases, and integrating cutting-edge AI/ML technologies including LLMs, RAG pipelines, and OpenAI APIs.
                   </p>
                   <p>
                     My work spans healthcare platforms with HIPAA-aligned security (JWT, RBAC), clinical data extraction using NLP, and high-performance multi-tenant web applications.
