@@ -3,7 +3,7 @@
 import { useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import Image from "next/image";
-import { FaGithub, FaExternalLinkAlt, FaBrain, FaHospital, FaHome, FaShieldAlt } from "react-icons/fa";
+import { FaExternalLinkAlt, FaBrain, FaHospital, FaHome, FaShieldAlt } from "react-icons/fa";
 import {
   SiReact, SiNodedotjs, SiExpress, SiMongodb, SiPython,
   SiTensorflow, SiScikitlearn, SiGoogle,
@@ -146,6 +146,7 @@ const Projects = () => {
     { name: "TypeScript", icon: SiTypescript, color: "#3178C6" },
     { name: "Tailwind CSS", icon: SiTailwindcss, color: "#38BDF8" },
   ],
+  live: "https://brdpdcsitapur.com/",
   image: "/projects/brdp01.png",
 },
     
@@ -170,6 +171,7 @@ const Projects = () => {
     { name: "Node.js", icon: SiNodedotjs, color: "#5FA04E" },
     { name: "OpenAI", icon: FaBrain, color: "#10A37F" },
   ],
+  live: "https://careershift3b.com/",
   image: "/projects/careershift.png",
 },
     {
@@ -350,28 +352,16 @@ const Projects = () => {
                   </div>
 
                   {/* Links */}
-                  {(project.github || project.live) && (
+                  {project.live && (
                     <div className="flex items-center gap-4 pt-2 border-t border-gray-100 dark:border-gray-800">
-                      {project.github && (
-                        <a
-                          href={project.github}
-                          target="_blank"
-                          rel="noopener noreferrer"
-                          className="inline-flex items-center gap-1.5 text-xs font-semibold text-gray-600 dark:text-gray-300 hover:text-indigo-600 dark:hover:text-indigo-400 transition-colors"
-                        >
-                          <FaGithub className="w-3.5 h-3.5" /> Source Code
-                        </a>
-                      )}
-                      {project.live && (
-                        <a
-                          href={project.live}
-                          target="_blank"
-                          rel="noopener noreferrer"
-                          className="inline-flex items-center gap-1.5 text-xs font-semibold text-indigo-600 dark:text-indigo-400 hover:underline transition-colors"
-                        >
-                          <FaExternalLinkAlt className="w-3 h-3" /> Live Demo
-                        </a>
-                      )}
+                      <a
+                        href={project.live}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="inline-flex items-center gap-1.5 text-xs font-semibold text-indigo-600 dark:text-indigo-400 hover:underline transition-colors"
+                      >
+                        <FaExternalLinkAlt className="w-3 h-3" /> Live Demo
+                      </a>
                     </div>
                   )}
                 </div>
