@@ -3,6 +3,7 @@
 import Image from 'next/image'
 import { motion } from 'framer-motion'
 import { FiCpu, FiGlobe, FiZap } from 'react-icons/fi'
+import { scrollToSection } from '@/lib/scroll'
 
 const Hero = () => {
   const stats = [
@@ -92,13 +93,17 @@ const Hero = () => {
 
             {/* CTA buttons */}
             <div className="flex flex-wrap gap-3">
-              <a href="#contact" className="button-primary">
+              <button
+                type="button"
+                onClick={() => scrollToSection('contact')}
+                className="button-primary cursor-pointer"
+              >
                 Get in touch
-              </a>
+              </button>
               <a
-                href="/Resume.pdf"
+                href="/Vivek_Resume.pdf"
                 className="button-secondary"
-                download="Vivek_Resume_Nov_26.pdf"
+                download="Vivek_Resume.pdf"
               >
                 Download résumé
               </a>
@@ -180,9 +185,10 @@ const Hero = () => {
           animate={{ y: [0, 8, 0] }}
           transition={{ duration: 1.6, repeat: Infinity, repeatType: 'reverse' }}
         >
-          <a
-            href="#about"
-            className="flex flex-col items-center text-xs text-gray-400 dark:text-gray-500 hover:text-indigo-600 dark:hover:text-indigo-400 transition-colors"
+          <button
+            type="button"
+            onClick={() => scrollToSection('about')}
+            className="flex flex-col items-center text-xs text-gray-400 dark:text-gray-500 hover:text-indigo-600 dark:hover:text-indigo-400 transition-colors cursor-pointer"
           >
             Scroll
             <span className="mt-1.5 inline-flex h-8 w-8 items-center justify-center rounded-full border border-gray-200 dark:border-gray-700">
@@ -190,7 +196,7 @@ const Hero = () => {
                 <path strokeLinecap="round" strokeLinejoin="round" d="M12 5v14m0 0-5-5m5 5 5-5" />
               </svg>
             </span>
-          </a>
+          </button>
         </motion.div>
       </div>
     </section>

@@ -5,6 +5,16 @@ import { useTheme } from 'next-themes'
 import { motion, AnimatePresence } from 'framer-motion'
 import Image from 'next/image'
 import { FiSun, FiMoon } from 'react-icons/fi'
+import { scrollToSection } from '@/lib/scroll'
+
+const MENU_ITEMS = [
+  { name: 'Home', id: 'home' },
+  { name: 'About', id: 'about' },
+  { name: 'Experience', id: 'experience' },
+  { name: 'Projects', id: 'projects' },
+  { name: 'Skills', id: 'skills' },
+  { name: 'Contact', id: 'contact' },
+] as const
 
 const Navbar = () => {
   const [mounted, setMounted] = useState(false)
@@ -13,26 +23,16 @@ const Navbar = () => {
   const [scrolled, setScrolled] = useState(false)
   const [activeSection, setActiveSection] = useState('home')
 
-  const menuItems = [
-    { name: 'Home', href: '#home' },
-    { name: 'About', href: '#about' },
-    { name: 'Experience', href: '#experience' },
-    { name: 'Projects', href: '#projects' },
-    { name: 'Skills', href: '#skills' },
-    { name: 'Contact', href: '#contact' },
-  ]
-
   const handleScroll = useCallback(() => {
     setScrolled(window.scrollY > 20)
 
     // Detect active section
-    const sections = menuItems.map((item) => item.href.replace('#', ''))
     let current = 'home'
-    for (const section of sections) {
-      const el = document.getElementById(section)
+    for (const item of MENU_ITEMS) {
+      const el = document.getElementById(item.id)
       if (el) {
         const rect = el.getBoundingClientRect()
-        if (rect.top <= 120) current = section
+        if (rect.top <= 120) current = item.id
       }
     }
     setActiveSection(current)
@@ -40,10 +40,19 @@ const Navbar = () => {
 
   useEffect(() => {
     setMounted(true)
+    if (window.location.hash) {
+      const initialSection = window.location.hash.slice(1)
+      scrollToSection(initialSection)
+    }
     handleScroll()
     window.addEventListener('scroll', handleScroll, { passive: true })
     return () => window.removeEventListener('scroll', handleScroll)
   }, [handleScroll])
+
+  const handleNavigate = (sectionId: string) => {
+    setIsOpen(false)
+    scrollToSection(sectionId)
+  }
 
   return (
     <motion.nav
@@ -58,7 +67,11 @@ const Navbar = () => {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex items-center justify-between h-16">
           {/* Logo */}
-          <a href="#home" className="flex items-center gap-2.5 group">
+          <button
+            type="button"
+            onClick={() => handleNavigate('home')}
+            className="flex items-center gap-2.5 group cursor-pointer"
+          >
             <motion.div
               whileHover={{ scale: 1.08, rotate: 5 }}
               transition={{ type: 'spring', stiffness: 400, damping: 15 }}
@@ -70,17 +83,18 @@ const Navbar = () => {
               Vivek Nath Tiwari
               <span className="text-indigo-600 dark:text-indigo-400"></span>
             </span>
-          </a>
+          </button>
 
           {/* Desktop Navigation */}
           <div className="hidden md:flex items-center gap-0.5">
-            {menuItems.map((item) => {
-              const isActive = activeSection === item.href.replace('#', '')
+            {MENU_ITEMS.map((item) => {
+              const isActive = activeSection === item.id
               return (
-                <a
+                <button
+                  type="button"
                   key={item.name}
-                  href={item.href}
-                  className="relative px-3.5 py-2 text-[13px] font-medium transition-colors duration-200 rounded-xl group"
+                  onClick={() => handleNavigate(item.id)}
+                  className="relative px-3.5 py-2 text-[13px] font-medium transition-colors duration-200 rounded-xl group cursor-pointer"
                 >
                   {/* Active indicator pill */}
                   {isActive && (
@@ -98,7 +112,7 @@ const Navbar = () => {
                   >
                     {item.name}
                   </span>
-                </a>
+                </button>
               )
             })}
 
@@ -181,17 +195,17 @@ const Navbar = () => {
           >
             <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-2">
               <div className="rounded-2xl bg-white/90 dark:bg-gray-900/90 backdrop-blur-xl border border-gray-200/60 dark:border-gray-700/60 shadow-lg shadow-black/[0.04] dark:shadow-black/20 p-3 space-y-0.5">
-                {menuItems.map((item, i) => {
-                  const isActive = activeSection === item.href.replace('#', '')
+                {MENU_ITEMS.map((item, i) => {
+                  const isActive = activeSection === item.id
                   return (
-                    <motion.a
+                    <motion.button
+                      type="button"
                       key={item.name}
-                      href={item.href}
                       initial={{ opacity: 0, x: -12 }}
                       animate={{ opacity: 1, x: 0 }}
                       transition={{ delay: i * 0.05 }}
-                      onClick={() => setIsOpen(false)}
-                      className={`flex items-center gap-3 px-4 py-3 rounded-xl text-sm font-medium transition-all duration-200 ${isActive
+                      onClick={() => handleNavigate(item.id)}
+                      className={`w-full text-left flex items-center gap-3 px-4 py-3 rounded-xl text-sm font-medium transition-all duration-200 ${isActive
                         ? 'bg-indigo-50 dark:bg-indigo-500/10 text-indigo-600 dark:text-indigo-400 font-semibold'
                         : 'text-gray-600 dark:text-gray-400 hover:bg-gray-50 dark:hover:bg-gray-800 hover:text-gray-900 dark:hover:text-white'
                         }`}
@@ -200,7 +214,7 @@ const Navbar = () => {
                         <span className="w-1.5 h-1.5 rounded-full bg-indigo-500" />
                       )}
                       {item.name}
-                    </motion.a>
+                    </motion.button>
                   )
                 })}
               </div>

@@ -9,7 +9,7 @@ import {
 import {
   SiTypescript, SiNextdotjs, SiTailwindcss, SiBootstrap, SiAxios,
   SiExpress, SiFastapi, SiSwagger, SiPostgresql, SiMysql,
-  SiMongodb, SiPrisma, SiOpenai, SiTensorflow, SiScikitlearn,
+  SiMongodb, SiPrisma, SiTensorflow, SiScikitlearn,
   SiNumpy, SiPandas, SiJsonwebtokens, SiGit, SiGithub,
   SiVercel, SiUbuntu, SiPostman, SiJira, SiPlotly
 } from "react-icons/si";
@@ -49,9 +49,9 @@ const Skills = () => {
     // AI/ML & Generative AI
     { name: "Machine Learning", icon: FaBrain, color: "#EC4899", category: "AI/ML & Generative AI" },
     { name: "Deep Learning", icon: FaRobot, color: "#8B5CF6", category: "AI/ML & Generative AI" },
-    { name: "LLM Integration", icon: SiOpenai, color: "#10A37F", category: "AI/ML & Generative AI" },
+    { name: "LLM Integration", icon: FaBrain, color: "#10A37F", category: "AI/ML & Generative AI" },
     { name: "RAG Pipelines", icon: FaDatabase, color: "#06B6D4", category: "AI/ML & Generative AI" },
-    { name: "OpenAI APIs", icon: SiOpenai, color: "#10A37F", category: "AI/ML & Generative AI" },
+    { name: "OpenAI APIs", icon: FaBrain, color: "#10A37F", category: "AI/ML & Generative AI" },
     { name: "TensorFlow", icon: SiTensorflow, color: "#FF6F00", category: "AI/ML & Generative AI" },
     { name: "Scikit-learn", icon: SiScikitlearn, color: "#F7931E", category: "AI/ML & Generative AI" },
     { name: "NumPy", icon: SiNumpy, color: "#013243", category: "AI/ML & Generative AI" },

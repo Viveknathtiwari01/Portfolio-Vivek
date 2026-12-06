@@ -6,9 +6,9 @@ import Image from "next/image";
 import { FaGithub, FaExternalLinkAlt, FaBrain, FaHospital, FaHome, FaShieldAlt } from "react-icons/fa";
 import {
   SiReact, SiNodedotjs, SiExpress, SiMongodb, SiPython,
-  SiTensorflow, SiScikitlearn, SiOpenai, SiGoogle,
+  SiTensorflow, SiScikitlearn, SiGoogle,
   SiTailwindcss, SiStreamlit, SiNextdotjs, SiPostgresql, SiClerk,
-  SiTypescript, SiPrisma, SiMysql, SiPandas, SiFastapi,
+  SiTypescript, SiPrisma, SiMysql, SiPandas, SiFastapi, SiVite,
 } from "react-icons/si";
 
 type ProjectCategory = "All" | "Key Projects" | "AI/ML & GenAI" | "Full Stack";
@@ -20,7 +20,7 @@ const Projects = () => {
 
   const projects = [
     {
-      title: "CareWays – AI-Powered Oncology Intelligence Platform",
+      title: "OncoPath AI – AI-Powered Oncology Intelligence Platform",
       domain: "Healthcare Technology / Oncology AI",
       categories: ["Key Projects", "AI/ML & GenAI", "Full Stack"],
       featured: true,
@@ -36,10 +36,10 @@ const Projects = () => {
         { name: "TypeScript", icon: SiTypescript, color: "#3178C6" },
         { name: "FastAPI", icon: SiFastapi, color: "#009688" },
         { name: "PostgreSQL", icon: SiPostgresql, color: "#336791" },
-        { name: "LLM / RAG", icon: SiOpenai, color: "#10A37F" },
+        { name: "LLM / RAG", icon: FaBrain, color: "#10A37F" },
         { name: "Tailwind CSS", icon: SiTailwindcss, color: "#38BDF8" },
       ],
-      image: "/projects/careways.svg",
+      image: "/projects/oncopath-ai.jpg",
     },
     {
       title: "smartClinix – ML-Based Healthcare Insights System",
@@ -62,10 +62,10 @@ const Projects = () => {
         { name: "TensorFlow", icon: SiTensorflow, color: "#FF6F00" },
       ],
       github: "https://github.com/Viveknathtiwari01/Disease-detection-system",
-      image: "/projects/smartclinix.svg",
+      image: "/projects/smartclinix.jpg",
     },
     {
-      title: "EmpowHER – Women's Healthcare & Wellness Platform",
+      title: "NurtureHer – Women's Healthcare & Wellness Platform",
       domain: "Healthcare / Women's Wellness",
       categories: ["Key Projects", "Full Stack"],
       featured: true,
@@ -83,10 +83,10 @@ const Projects = () => {
         { name: "MySQL", icon: SiMysql, color: "#4479A1" },
         { name: "Tailwind CSS", icon: SiTailwindcss, color: "#38BDF8" },
       ],
-      image: "/projects/empowher.svg",
+      image: "/projects/nurtureher.jpg",
     },
     {
-      title: "Cozyspace – Property & Service Management Platform",
+      title: "DwellCraft – Property & Service Management Platform",
       domain: "Property Management / Kuwait",
       categories: ["Key Projects", "Full Stack"],
       featured: true,
@@ -104,7 +104,7 @@ const Projects = () => {
         { name: "MySQL", icon: SiMysql, color: "#4479A1" },
         { name: "Tailwind CSS", icon: SiTailwindcss, color: "#38BDF8" },
       ],
-      image: "/projects/cozyspace.svg",
+      image: "/projects/dwellcraft.jpg",
     },
     {
       title: "FitFussion — AI Wellness Platform",
@@ -146,6 +146,7 @@ const Projects = () => {
     { name: "TypeScript", icon: SiTypescript, color: "#3178C6" },
     { name: "Tailwind CSS", icon: SiTailwindcss, color: "#38BDF8" },
   ],
+  image: "/projects/brdp01.png",
 },
     
 {
@@ -167,8 +168,9 @@ const Projects = () => {
     { name: "Vite", icon: SiVite, color: "#646CFF" },
     { name: "Tailwind CSS", icon: SiTailwindcss, color: "#38BDF8" },
     { name: "Node.js", icon: SiNodedotjs, color: "#5FA04E" },
-    { name: "OpenAI", icon: SiOpenai, color: "#10A37F" },
+    { name: "OpenAI", icon: FaBrain, color: "#10A37F" },
   ],
+  image: "/projects/careershift.png",
 },
     {
       title: "WhatsApp Chat Analysis — AI Insight Tool",
@@ -228,7 +230,7 @@ const Projects = () => {
         { name: "Node.js", icon: SiNodedotjs, color: "#339933" },
         { name: "Express", icon: SiExpress, color: "#339933" },
         { name: "MongoDB", icon: SiMongodb, color: "#47A248" },
-        { name: "OpenAI", icon: SiOpenai, color: "#10A37F" },
+        { name: "OpenAI", icon: FaBrain, color: "#10A37F" },
         { name: "React", icon: SiReact, color: "#61DAFB" },
       ],
       github: "https://github.com/Viveknathtiwari01/CHATVERSE",
@@ -309,14 +311,6 @@ const Projects = () => {
                       {project.domain}
                     </span>
                   </div>
-
-                  {project.featured && (
-                    <div className="absolute top-3 right-3 z-10">
-                      <span className="inline-flex items-center px-2 py-0.5 text-[9px] font-extrabold uppercase tracking-widest rounded-full bg-amber-500 text-slate-950 shadow-md">
-                        Resume Project
-                      </span>
-                    </div>
-                  )}
                 </div>
 
                 {/* Content */}

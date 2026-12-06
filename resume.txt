@@ -14,19 +14,19 @@ TECHNICAL SKILLS
 • DevOps, Deployment & Tools: Git, GitHub, Vercel, Linux (Ubuntu), VS Code, Cursor, Antigravity, Lovable, Postman, Jira
 
 KEY PROJECTS
-CareWays – AI-Powered Oncology Intelligence Platform
+OncoPath AI – AI-Powered Oncology Intelligence Platform
 Domain: Healthcare Technology / Oncology AI
 • Developed end-to-end patient workflows, including onboarding, medical history collection, cancer information management, service selection, document management, and care preferences.
 • Integrated AI/LLM-powered treatment pathway matching to recommend suitable healthcare institutions and physicians based on patient profiles and clinical data.
 • Developed RESTful API integrations, managed PostgreSQL databases, enhanced administrative dashboards, and implemented HIPAA-aligned security measures, including JWT authentication, RBAC, and secure patient data handling.
 
-EmpowHER – Women's Healthcare & Wellness Platform
+NurtureHer – Women's Healthcare & Wellness Platform
 Domain: Healthcare / Women's Wellness
 • Contributed to developing a women's healthcare platform focused on pregnancy tracking, health monitoring, and partner collaboration.
 • Developed backend functionalities and integrated MySQL database operations to manage health updates, pregnancy milestones, and user information.
 • Enhanced application features to enable users to track pregnancy progress and securely share health updates with their partners.
 
-Cozyspace – Property & Service Management Platform
+DwellCraft – Property & Service Management Platform
 Domain: Property Management / E-commerce
 • Contributed to the development of a Kuwait-based property & service management platform connecting customers with service providers.
 • Developed frontend features and integrated backend RESTful APIs to support property management, service coordination, and seamless user interactions.

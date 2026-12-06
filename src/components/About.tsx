@@ -7,6 +7,7 @@ import { FaGraduationCap, FaLaptopCode, FaRocket } from 'react-icons/fa'
 import { FiCpu, FiTarget, FiUsers } from 'react-icons/fi'
 import EducationModal from './EducationModal'
 import GoalsModal from './GoalsModal'
+import { scrollToSection } from '@/lib/scroll'
 
 const About = () => {
   const [isEducationModalOpen, setIsEducationModalOpen] = useState(false)
@@ -63,7 +64,7 @@ const About = () => {
       icon: FaLaptopCode,
       title: 'Projects',
       description: 'From AI wellness platforms to data-rich dashboards — products I\'ve launched.',
-      href: '#projects',
+      onClick: () => scrollToSection('projects'),
       cta: 'Explore projects',
     },
     {
@@ -254,20 +255,17 @@ const About = () => {
               </div>
             )
 
-            const cardClass = 'group glass-card p-5 cursor-pointer'
-
-            if (card.href) {
-              return (
-                <a key={card.title} href={card.href} className={cardClass}>
-                  {inner}
-                </a>
-              )
-            }
+            const cardClass = 'group glass-card p-5 cursor-pointer text-left w-full'
 
             return (
-              <div key={card.title} onClick={card.onClick} className={cardClass}>
+              <button
+                type="button"
+                key={card.title}
+                onClick={card.onClick}
+                className={cardClass}
+              >
                 {inner}
-              </div>
+              </button>
             )
           })}
         </motion.div>
